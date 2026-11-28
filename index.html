@@ -6,7 +6,7 @@
     <title>👑 Billionaire Circle - Enrollment Hub</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <style>
-        /* --- GLOBAL RESET &amp; TYPOGRAPHY --- */
+        /* --- GLOBAL RESET &amp;amp; TYPOGRAPHY --- */
         body {
             font-family: 'Roboto', sans-serif;
             background-color: #e8f5e9; /* Light Mint Green Background */
@@ -47,7 +47,7 @@
             font-weight: 700;
         }
 
-        /* --- RATING SECTION (All Ratings Gallery) --- */
+        /* --- RATINGS SECTION (All Ratings Gallery) --- */
         .ratings-gallery {
             text-align: center;
             margin-bottom: 50px;
@@ -82,7 +82,7 @@
             font-size: 1.5em;
         }
 
-        /* --- CORE VALUE PROP &amp; EARNINGS VISUAL --- */
+        /* --- CORE VALUE PROP &amp;amp; EARNINGS VISUAL --- */
         .value-prop {
             display: flex;
             gap: 50px;
@@ -149,7 +149,7 @@
             margin-bottom: 8px;
         }
 
-        /* --- MARKETING HUB (Code Generator &amp; Chart Trigger) --- */
+        /* --- MARKETING HUB (Example Code &amp;amp;amp;) --- */
         .marketing-hub {
             text-align: center;
             padding: 40px;
@@ -158,35 +158,23 @@
             margin-top: 40px;
             border: 2px dashed #4caf50;
         }
-        .code-generator-area {
-            margin-top: 20px;
-            padding: 20px;
-            border: 1px solid #81c784;
+        .example-code-box {
+            display: inline-block;
+            background-color: #1b5e20;
+            color: #ffffff;
+            padding: 20px 40px;
             border-radius: 10px;
-        }
-        #generatedCode {
-            font-size: 2em;
+            font-size: 1.8em;
             font-weight: 900;
-            color: #1b5e20;
-            margin: 15px 0;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .example-code-box span {
+            font-size: 0.6em;
             display: block;
-        }
-        .action-buttons button {
-            padding: 12px 25px;
-            margin: 10px 10px 0 0;
-            font-size: 1.1em;
-            cursor: pointer;
-            border: none;
-            border-radius: 8px;
-            transition: background-color 0.3s;
-        }
-        #generateCodeBtn {
-            background-color: #ffc107; /* Yellow for generation */
-            color: #121212;
-        }
-        #viewChartBtn {
-            background-color: #2e7d32; /* Green for chart */
-            color: white;
+            font-weight: normal;
+            margin-top: 5px;
+            color: #a5d6a7;
         }
 
         /* --- FINAL CALL TO ACTION --- */
@@ -216,47 +204,11 @@
             background-color: #388e3c; 
             transform: scale(1.05);
         }
-
-        /* --- MODAL STYLING (For Chart) --- */
-        .modal {
-            display: none; /* Hidden by default */
-            position: fixed;
-            z-index: 100;
-            left: 0;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            overflow: auto;
-            background-color: rgba(0,0,0,0.7);
-            padding-top: 50px;
-        }
-        .modal-content {
-            background-color: #fff;
-            margin: auto;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 90%;
-            width: 800px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-            position: relative;
-        }
-        .close-btn {
-            color: #aaa;
-            float: right;
-            font-size: 28px;
-            font-weight: bold;
-            cursor: pointer;
-        }
-        .close-btn:hover, .close-btn:focus {
-            color: #1b5e20;
-            text-decoration: none;
-        }
-        #myChartContainer {
-            margin-top: 20px;
-            padding: 20px;
-            border: 2px solid #81c784;
-            border-radius: 10px;
-            text-align: center;
+        .tracking-note {
+            display: block !important; 
+            margin-top: 20px !important;
+            font-size: 1.1em;
+            color: #388e3c;
         }
 
         /* --- MEDIA QUERIES --- */
@@ -288,7 +240,7 @@
         <!-- 1. HERO SECTION -->
         <header class="hero">
             <h1>👑 BILLIONAIRE CIRCLE</h1>
-            <p class="tagline">Ang Pinaka-Lucrative na Path sa Residual Income &amp; Financial Freedom</p>
+            <p class="tagline">Ang Pinaka-Lucrative na Path sa Residual Income &amp;amp; Financial Freedom</p>
             <p style="font-size: 1.2em; color: #555;">Mag-enroll ngayon at awtomatikong makakuha ng 10% return base sa iyong network!</p>
         </header>
 
@@ -318,18 +270,18 @@
             </div>
         </section>
 
-        <!-- 3. CORE VALUE PROP & EARNINGS VISUAL -->
+        <!-- 3. CORE VALUE PROP &amp; EARNINGS VISUAL -->
         <section class="value-prop">
 
-            <!-- EARNINGS VISUAL (Simplified Chart concept) -->
+            <!-- EARNINGS VISUAL (Chart Simulation) -->
             <div class="earning-visual">
-                <h3 class="chart-title">Ang Mechanics: 10% Daily Return System</h3>
+                <h3 class="chart-title">Ang Pag-Unlad: ₱100 Base, 10% Daily Growth</h3>
                 <div class="earning-diagram" id="earningDiagram">
                     0 Pesos (Initial Deposit)
                     <span style="display: block; font-size: 0.7em; color: #4caf50;">+ 10% GAIN (Daily)</span>
                 </div>
-                <p class="diagram-label">Start from zero and let the network drive your growth.</p>
-                <button id="viewChartBtn" style="margin-top: 15px; padding: 10px 20px; background-color: #ffc107; border-radius: 5px; border: none; cursor: pointer;">View Detailed Daily Growth Chart</button>
+                <p class="diagram-label">Simulated Target: Up to ₱100,000+ per investment cycle.</p>
+                <button id="viewChartBtn" style="margin-top: 15px; padding: 10px 20px; background-color: #ffc107; border-radius: 5px; border: none; cursor: pointer;">View Daily Earning Simulation</button>
             </div>
 
             <!-- BENEFITS LIST -->
@@ -338,13 +290,13 @@
                 <div class="feature-item">
                     <h4>✅ Automatic Earning System</h4>
                     <ul>
-                        <li>10% bonus per referral. Walang manual calculation.</li>
-                        <li>Passive income generation sa bawat invite.</li>
+                        <li>Base Income: ₱100.00</li>
+                        <li>Per Invite: 10% of Base (₱10.00 minimum/per invite).</li>
                     </ul>
                 </div>
 
                 <div class="feature-item">
-                    <h4>🤝 Community &amp; Support</h4>
+                    <h4>🤝 Community &amp;amp;amp; Support</h4>
                     <ul>
                         <li>Exclusive circle ng mga successful investor.</li>
                         <li>Access to mentorship at financial insights.</li>
@@ -362,28 +314,28 @@
             </div>
         </section>
 
-        <!-- 4. MARKETING HUB (Code Generator) -->
+        <!-- 4. MARKETING HUB (Example Code &amp;amp;amp;) -->
         <section class="marketing-hub">
-            <h3 style="color: #1b5e20;">🚀 I-Personalize ang Iyong Marketing Strategy</h3>
-            <p style="font-size: 1.1em;">Hayaan mong mag-generate ng natatanging code ang sistema para mas madali kang ma-track. Mag-click ng button para makuha ang sarili mong unique referral code!</p>
+            <h3>⭐ Ang Iyong Enrollment Details &amp;amp;amp; Example Code ⭐</h3>
+            <p style="font-size: 1.1em;">Sa pag-enroll, automatic kang bibigyan ng sariling link/code para sa tracking. Kung wala pa, ito ang SAMPLE code para sa reference:</p>
 
-            <div class="code-generator-area">
-                <button id="generateCodeBtn">🔑 Get My Unique Referral Code</button>
-                <p style="font-weight: bold; margin-top: 15px;">Your Code Is:</p>
-                <strong id="generatedCode">-- Awaiting Generation --</strong>
+            <div class="example-code-box">
+                CODE: GC-BILLION-XYZ123
+                <span>Sample Code para sa Iyong Pagsisimula.</span>
             </div>
         </section>
 
         <!-- 5. FINAL CALL TO ACTION -->
         <section class="cta-footer">
-            <h2 style="color: #1b5e20;">Ready to Join the Circle?</h2>
-            <p>I-click ang button sa ibaba para magsimula sa pag-register at makuha ang 10% auto-return boost.</p>
+            <h2>Ready to Join the Circle?</h2>
+            <p>I-click ang button sa ibaba para magsimula sa pag-register at i-secure ang iyong slot.</p>
 
             <!-- Primary CTA Link -->
             <a href="https://docs.google.com/forms/d/1btgRw4g6FzqTT7ZHqAzm15IaUXbMCs484kpeNhR5uLc/edit?usp=drivesdk" target="_blank">
-                <button class="submit-btn">🔥 ENROLL NOW &amp; ACCESS PLATFORM 🔥</button>
+                <button class="submit-btn">🔥 ENROLL NOW &amp;amp; ACCESS PLATFORM 🔥</button>
             </a>
 
+            <p class="tracking-note">AFTER DEPOSITING: Automatic kang makakatanggap ng email notification para ma-track ang iyong daily income at performance!</p>
             <p style="margin-top: 30px; font-size: 0.9em; color: #777;">*Note: Kung may 402 error, siguraduhin na naka-SET sa "Anyone with the link can respond" ang form mo sa Google Drive.</p>
         </section>
 
@@ -394,14 +346,13 @@
         <div class="modal-content">
             <span class="close-btn" id="closeModal">&times;</span>
             <h2 style="color: #1b5e20;">💰 My Wealth Tracker Dashboard</h2>
-            <p style="color: #555;">This is your personalized earnings simulation, designed to show the 10% Daily Return based on your initial deposit.</p>
+            <p style="color: #555;">This dashboard simulates your earnings based on the ₱100 base deposit and 10% daily returns, tracking progress toward your goal.</p>
 
             <div id="myChartContainer">
-                <p style="font-size: 1.5em; font-weight: bold; color: #2e7d32;" id="depositDisplay">Initial Investment: ₱0.00</p>
-                <p style="font-size: 1.5em; font-weight: bold; color: #ff9800;" id="returnDisplay">Total Accumulated Returns: ₱0.00</p>
-                <p style="font-size: 1.2em; color: #4caf50; margin-top: 10px;">Daily Growth Rate: 10%</p>
+                <p id="depositDisplay" style="font-size: 1.5em; font-weight: bold; color: #2e7d32;">Initial Investment: ₱0.00</p>
+                <p id="returnDisplay" style="font-size: 1.5em; font-weight: bold; color: #ff9800;">Total Accumulated Returns: ₱0.00</p>
 
-                <!-- Placeholder for a detailed chart visualization -->
+                <!-- This div simulates the growing chart bar/gauge -->
                 <div style="height: 200px; background-color: #dcedc8; border-radius: 10px; margin-top: 20px; display: flex; align-items: center; justify-content: center; color: #388e3c; transition: background-image 0.5s ease;" id="chartPlaceholder">
                     Progress: 0.0%
                 </div>
@@ -412,21 +363,7 @@
 
     <script>
         // --- JAVASCRIPT FOR INTERACTIVITY ---
-        // 1. REFERRAL CODE GENERATION
-        const generateCodeBtn = document.getElementById('generateCodeBtn');
-        const generatedCodeEl = document.getElementById('generatedCode');
-
-        generateCodeBtn.addEventListener('click', () => {
-            // Generates a unique alphanumeric code (e.g., 8 characters)
-            const characters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
-            let code = '';
-            for (let i = 0; i &lt; 8; i++) {
-                code += characters.charAt(Math.floor(Math.random() * characters.length));
-            }
-            generatedCodeEl.textContent = code;
-        });
-
-        // 2. CHART MODAL LOGIC
+        // 1. CHART LOGIC
         const modal = document.getElementById('chartModal');
         const viewChartBtn = document.getElementById('viewChartBtn');
         const closeModal = document.getElementById('closeModal');
@@ -460,14 +397,20 @@
             updateChartDisplay();
         };
 
-        // Simulation function: Simulate 1 day's growth
+        // Simulation function: Calculate daily gain based on total capital (Deposit + Earnings)
         const simulateDailyGrowth = () => {
             if (currentDeposit === 0) {
-                // If starting from zero, we assume the system gives an initial seed or profit based on potential.
-                // For the zero start, we simulate the first unit gain.
-                totalEarned = 100; // Initial simulated payout for easy tracking
-                currentDeposit = 0; // Keep deposit at zero as requested
+                // Based on the prompt: Deposit 100 pesos -> Income per invite is 10 pesos.
+                // We treat the initial deposit as the starting base for investment/payout.
+                const initialBase = 100; 
+                const dailyGain = initialBase * 0.10; // 10% of the base
+                totalEarned += dailyGain;
+
+                // Optionally increase the base slightly to show compounding growth (optional complexity)
+                currentDeposit += dailyGain; 
+
             } else {
+                // Compound growth on existing capital
                 const dailyGain = (currentDeposit + totalEarned) * 0.10;
                 totalEarned += dailyGain;
             }
@@ -477,8 +420,13 @@
         // Event Listeners for Modal
         viewChartBtn.onclick = () => {
             initializeChart(); // Reset before showing
-            // Simulate at least one day of growth when the chart is opened
-            simulateDailyGrowth(); 
+
+            // We simulate 5 'days' of growth by calling the simulation function multiple times
+            let daysToSimulate = 5; // Showing a short window for the demo
+            for(let i = 0; i < daysToSimulate; i++) {
+                simulateDailyGrowth();
+            }
+
             modal.style.display = "block";
         }
         closeModal.onclick = () => {
@@ -494,10 +442,9 @@
             alert("Chart reset successfully! Ready to track from zero.");
         }
 
-        // Initialization on load
         window.onload = () => {
-            // Ensure the code generator is ready and the modal elements are linked
-            // (Initialization is handled by the initial HTML state)
+            // Ensure initial state is set correctly
+            initializeChart(); 
         };
     </script>
 </body>
