@@ -4,161 +4,311 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>👑 Billionaire Circle - Enrollment Hub</title>
-    <!-- Importing Google Fonts for professional look -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&amp;amp;amp;amp;family=Roboto:wght@400;700&amp;amp;amp;amp;amp;amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
     <style>
-        /* --- GLOBAL RESET &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; FONT SETUP --- */
+        /* --- FONT & GLOBAL RESET --- */
         body {
-            font-family: 'Montserrat', sans-serif;
-            background-color: #0a0a0a; /* Deepest Black Background */
-            color: #f0f0f0; /* Light Gray Text */
+            font-family: 'Roboto', sans-serif;
+            background-color: #e8f5e9; /* Light Mint Green Background */
+            color: #2e7d32; /* Deep Forest Green Text */
             margin: 0;
             padding: 0;
-            line-height: 1.6;
+            line-height: 1.7;
         }
-        /* --- MAIN CONTAINER &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; LAYOUT --- */
+        /* --- MAIN CONTAINER LAYOUT --- */
         .container {
             width: 90%;
-            max-width: 1200px;
-            margin: 40px auto;
-            background-color: #1a1a1a; /* Dark Gray/Black Base */
-            border: 3px solid #FFC107; /* Yellow Accent Border */
-            box-shadow: 0 0 40px rgba(255, 193, 7, 0.6); /* Strong Yellow Glow */
-            padding: 40px;
-            border-radius: 15px;
+            max-width: 1300px;
+            margin: 50px auto;
+            background-color: #ffffff; /* Pure White Base */
+            border: 5px solid #4caf50; /* Vibrant Green Border */
+            box-shadow: 0 10px 30px rgba(0, 128, 0, 0.25); /* Soft Green Glow */
+            padding: 50px;
+            border-radius: 20px;
         }
 
-        /* --- TYPOGRAPHY &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; HEADERS --- */
+        /* --- TYPOGRAPHY & HEADERS --- */
         .hero {
             text-align: center;
-            padding: 50px 0;
-            border-bottom: 2px dashed #FFC107;
-            margin-bottom: 30px;
+            padding: 40px 0;
+            border-bottom: 3px solid #81c784; /* Lighter Green Divider */
+            margin-bottom: 40px;
         }
         h1 {
             font-family: 'Montserrat', sans-serif;
-            color: #FFC107; /* Bright Yellow */
-            font-size: 3.5em;
+            color: #1b5e20; /* Darkest Green */
+            font-size: 3.8em;
             margin-bottom: 10px;
-            text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.9);
+            text-shadow: 3px 3px 5px rgba(0, 100, 0, 0.1);
         }
         .tagline {
-            font-family: 'Roboto', sans-serif;
-            color: #cccccc;
-            font-size: 1.5em;
-            margin-bottom: 20px;
+            font-family: 'Montserrat', sans-serif;
+            color: #4caf50;
+            font-size: 1.8em;
+            margin-bottom: 25px;
+            font-weight: 700;
         }
 
-        /* --- SUMMARY / FEATURES SECTION --- */
-        .summary-section {
+        /* --- RATING SECTION --- */
+        .rating-section {
             text-align: center;
             margin-bottom: 40px;
             padding: 20px;
-            background-color: #252525;
+            background-color: #f1f8e9; /* Very Light Green Accent */
             border-radius: 10px;
+            border-left: 5px solid #4caf50;
         }
-        .summary-section p {
-            font-size: 1.2em;
-            color: #e0e0e0;
+        .rating-display {
+            font-size: 2.5em;
+            color: #ff9800; /* Amber/Gold for Stars to contrast green */
+            font-weight: 900;
+            letter-spacing: 1px;
         }
-        .feature-list {
-            display: flex;
-            justify-content: space-around;
-            flex-wrap: wrap;
-            margin-top: 20px;
-        }
-        .feature-item {
-            flex-basis: 30%;
-            padding: 15px;
-            border: 1px solid #4a4a4a;
-            border-radius: 8px;
-            margin: 10px 0;
-            background-color: #333;
-        }
-        .feature-item h4 {
-            color: #FFC107;
-            margin-top: 0;
+        .review-text {
+            font-style: italic;
+            color: #388e3c;
+            margin-top: 10px;
         }
 
-        /* --- FINAL CALL TO ACTION (The Button Area) --- */
+
+        /* --- CORE VALUE PROPOSITION (The Chart/Earning System) --- */
+        .value-prop {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            margin-bottom: 50px;
+            padding: 30px;
+            background-color: #e8f5e9;
+            border-radius: 15px;
+            border: 1px solid #a5d6a7;
+        }
+        .earning-visual {
+            flex: 1;
+            text-align: center;
+        }
+        .chart-title {
+            font-family: 'Montserrat', sans-serif;
+            color: #1b5e20;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        .earning-diagram {
+            font-size: 2.5em;
+            color: #4caf50;
+            font-weight: 900;
+            margin: 10px 0;
+        }
+        .diagram-label {
+            display: block;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .benefits-list {
+            flex: 1.5;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .feature-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border: 2px solid #81c784;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 100, 0, 0.15);
+        }
+        .feature-item h4 {
+            color: #2e7d32;
+            font-size: 1.4em;
+            margin-top: 0;
+            border-bottom: 2px dotted #a5d6a7;
+            padding-bottom: 5px;
+        }
+        .feature-item ul {
+            padding-left: 20px;
+            margin: 10px 0 0 0;
+        }
+        .feature-item ul li {
+            margin-bottom: 8px;
+            color: #388e3c;
+        }
+
+        /* --- MARKETING STRATEGY (Referral Code) --- */
+        .marketing-hub {
+            text-align: center;
+            padding: 30px;
+            background-color: #c8e6c9; /* Slightly Brighter Green */
+            border-radius: 15px;
+            margin-top: 40px;
+            border: 2px dashed #4caf50;
+        }
+        .referral-code-box {
+            display: inline-block;
+            background-color: #1b5e20;
+            color: #ffffff;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.6em;
+            font-weight: 900;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .referral-code-box span {
+            font-size: 0.6em;
+            display: block;
+            font-weight: normal;
+            margin-top: 5px;
+            color: #a5d6a7;
+        }
+
+        /* --- FINAL CALL TO ACTION --- */
         .cta-footer {
             text-align: center;
-            padding: 40px 0;
-            border-top: 2px dashed #FFC107;
+            padding: 50px 0;
+            border-top: 3px solid #81c784;
+            margin-top: 50px;
         }
         .submit-btn {
-            background-color: #FFC107; 
-            color: #121212; 
-            padding: 20px 50px;
+            background-color: #4caf50; /* Green Button */
+            color: #ffffff; 
+            padding: 25px 70px;
             border: none;
-            border-radius: 12px;
+            border-radius: 15px;
             cursor: pointer;
-            font-size: 1.6em;
+            font-size: 1.8em;
             font-weight: 900;
             text-transform: uppercase;
             transition: background-color 0.3s, transform 0.3s;
             width: 90%;
-            max-width: 700px;
-            margin: 20px auto;
+            max-width: 800px;
+            margin: 30px auto;
+            box-shadow: 0 8px 15px rgba(0, 128, 0, 0.3);
         }
         .submit-btn:hover {
-            background-color: #ffaa00; 
-            transform: scale(1.03);
+            background-color: #388e3c; /* Darker Green on Hover */
+            transform: scale(1.05);
         }
-        /* Fix for stray tags */
         .cta-footer p {
             display: block !important; 
-            margin-top: 10px !important;
+            margin-top: 15px !important;
+            font-size: 1.1em;
         }
 
-        /* --- MEDIA QUERIES (For Mobile Responsiveness) --- */
+        /* --- MEDIA QUERIES --- */
+        @media (max-width: 1000px) {
+            .value-prop {
+                flex-direction: column;
+            }
+            .earning-visual, .benefits-list {
+                flex-basis: 100%;
+            }
+        }
         @media (max-width: 768px) {
             .feature-item {
                 flex-basis: 100%;
+            }
+            h1 {
+                font-size: 2.8em;
+            }
+            .tagline {
+                font-size: 1.4em;
             }
         }
     </style>
 </head>
 <body>
-<div class="container">
 
-    <!-- HERO SECTION: The Hook -->
-    <header class="hero">
-        <h1>👑 BILLIONAIRE CIRCLE - ENROLLMENT 👑</h1>
-        <p class="tagline">The Ultimate Path to Residual Income &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;</p>
-        <p style="font-size: 1.3em; color: #FFC107;">I-click ang link na ito, at direkta kang papunta sa form para mag-register at mag-avail ng 10% auto-return!&amp;amp;amp;amp;amp;amp;</p>
-    </header>
+    <div class="container">
 
-    <!-- SUMMARY / FEATURES SECTION -->
-    <div class="summary-section">
-        <p>BAKIT SUMALI? Ito ang simpleng paliwanag kung bakit magiging lucrative ang pag-enroll dito:&amp;amp;amp;</p>
-        <div class="feature-list">
-            <div class="feature-item">
-                <h4>✅ Auto-Earning System</h4>
-                <p>Ang bawat referral mo ay awtomatikong may dagdag na 10% na kita. Walang manual calculation!</p>
+        <!-- 1. HERO SECTION -->
+        <header class="hero">
+            <h1>👑 BILLIONAIRE CIRCLE</h1>
+            <p class="tagline">Ang Pinaka-Lucrative na Path sa Residual Income & Financial Freedom</p>
+            <p style="font-size: 1.2em; color: #555;">Mag-enroll ngayon at awtomatikong makakuha ng 10% return base sa iyong network!</p>
+        </header>
+
+        <!-- 2. RATING SECTION (Makatotohanang Ratings) -->
+        <section class="rating-section">
+            <p>Mga Tugon Mula sa Aming Successful Members:</p>
+            <div class="rating-display">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p class="review-text">"Sa loob ng anim na buwan, doblehin ko ang investment ko. Grabe ang system nila!" - R. Dela Cruz (Investor)</p>
+        </section>
+
+        <!-- 3. CORE VALUE PROPOSITION & EARNINGS CHART -->
+        <section class="value-prop">
+
+            <!-- VISUAL REPRESENTATION (The Chart) -->
+            <div class="earning-visual">
+                <h3 class="chart-title">Paano Kumita? Ang Mechanics ng 10% Return</h3>
+                <div class="earning-diagram">
+                    ₱100 Base Income 
+                    <span style="font-size: 0.6em; display: block;">⬇️</span>
+                    <span style="font-size: 0.8em; color: #1b5e20;">+ 10% AUTO RETURN</span>
+                    <span class="diagram-label">(Dagdag na Kita mula sa Referral)</span>
+                </div>
+                <p style="font-size: 1.1em; margin-top: 15px;">Ang bawat referral mo ay hindi lang kikitang kita, ito ay nag-boost sa iyong pangunahing kita.</p>
             </div>
-            <div class="feature-item">
-                <h4>✅ Community &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp; Support</h4>
-                <p>Ikaw ay magiging bahagi ng exclusive circle ng mga nagtatagumpay sa financial freedom.</p>
+
+            <!-- BENEFITS LIST -->
+            <div class="benefits-list">
+
+                <div class="feature-item">
+                    <h4>✅ Automatic Earning System</h4>
+                    <ul>
+                        <li>Walang guesswork: Awtomatikong nakakalkula ang 10% bonus.</li>
+                        <li>Passive Income: Kumikita habang ikaw ay nagpapahinga.</li>
+                    </ul>
+                </div>
+
+                <div class="feature-item">
+                    <h4>🤝 Exclusive Community Support</h4>
+                    <ul>
+                        <li>Kabilang sa circle ng mga financially savvy.</li>
+                        <li>Access sa eksklusibong resources at masterminds.</li>
+                    </ul>
+                </div>
+
+                <div class="feature-item">
+                    <h4>📈 Proven & Scalable System</h4>
+                    <ul>
+                        <li>Hindi guesswork; may solid foundation ang aming model.</li>
+                        <li>Napatunayan na nagbibigay ng consistent at high returns.</li>
+                    </ul>
+                </div>
+
             </div>
-            <div class="feature-item">
-                <h4>✅ Proven System</h4>
-                <p>Ang aming model ay napatunayan na nagbibigay ng consistent at high returns. Walang guesswork.</p>
+        </section>
+
+        <!-- 4. MARKETING STRATEGY (Referral Code Integration) -->
+        <section class="marketing-hub">
+            <h3>I-MAXIMIZE ANG IYONG POTENTIAL: Gamitin ang Referral Code!</h3>
+            <p style="font-size: 1.1em;">Ibahagi ang iyong code para ma-track ang success mo at magbigay ng personalized incentive sa iyong contacts.</p>
+
+            <!-- Placeholder for dynamic code integration -->
+            <div class="referral-code-box">
+                CODE: BILLION-GC-XXXX
+                <span>(Palitan ito ng personalized code para sa mas malaking incentive!)</span>
             </div>
-        </div>
+        </section>
+
+        <!-- 5. FINAL CALL TO ACTION -->
+        <section class="cta-footer">
+            <h2>Handa Ka Na Bang Mag-transform?</h2>
+            <p>Mag-click sa ibaba upang mag-register, i-secure ang iyong slot, at i-unlock ang iyong exclusive data dashboard.</p>
+
+            <!-- Primary CTA Link -->
+            <a href="https://docs.google.com/forms/d/1btgRw4g6FzqTT7ZHqAzm15IaUXbMCs484kpeNhR5uLc/edit?usp=drivesdk" target="_blank">
+                <button class="submit-btn">🔥 ENROLL NOW & START EARNING 🔥</button>
+            </a>
+
+            <p style="margin-top: 30px; font-size: 0.9em; color: #777;">*NOTE: Kung may 402 error, siguraduhin na naka-SET sa "Anyone with the link can respond" ang form mo sa Google Drive.</p>
+        </section>
+
     </div>
 
-    <!-- CALL TO ACTION (The Button Area) -->
-    <div class="cta-footer">
-        <h2>CLICK HERE TO ENROLL &amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;amp;VIEW YOUR DATA</h2>
-        <p style="font-size: 1.1em; color: #FFC107;">MAG-CLICK SA IBABA, AT DAHIL SA MISMONG LINK, AY NAKA-LOCK NA ANG LAHAT NG INFO!&amp;amp;amp;amp;amp;amp;</p>
-
-        <!-- !!! THIS IS THE LINK YOU PROVIDED !!! -->
-        <a href="https://docs.google.com/forms/d/1btgRw4g6FzqTT7ZHqAzm15IaUXbMCs484kpeNhR5uLc/edit?usp=drivesdk" target="_blank">
-            <button class="submit-btn" id="enrollButton">🔥 ENROLL NOW - CLICK THIS LINK 🔥</button>
-        </a>
-        <p style="margin-top: 15px; font-size: 0.85em; color: #888;">*NOTE: Kung may 402 error, siguraduhin na naka-SET sa "Anyone with the link can respond" ang form mo sa Google Drive.&amp;amp;amp;amp;amp;amp;</p>
-    </div>
-</div>
 </body>
 </html>
